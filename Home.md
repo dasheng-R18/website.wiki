@@ -15,7 +15,7 @@
 ## 如何使用
 
 连接到外网后， 就可以登陆 r18.com 了 <br/>
-这里建议用些国外的浏览器例如 火狐, 或者谷歌的chrome 来打开网页。  安全鸭 ~
+**这里建议用些国外的浏览器例如 火狐, 或者谷歌的chrome 来打开网页。  安全鸭 ~**
 
 [<img src="https://res.cloudinary.com/drvlvxidz/image/upload/v1583447599/tt-Github/VPN/Image-14_sx2ou7.jpg">](https://cutt.ly/8r1pnqc)	
 
