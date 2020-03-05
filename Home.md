@@ -40,3 +40,5 @@
 ## 常见问题
 
 可以到评论区留言给老司机
+https://github.com/dasheng-R18/website/issues
+
