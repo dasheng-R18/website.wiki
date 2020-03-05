@@ -5,7 +5,7 @@
 
 ## 关于如何打开网页
 
-一般需要个 爬tiz 的工具例如 Nord.     
+一般需要个 爬tiz 的**工具例如 [Nord](http://get.affiliatescn.net/aff_c?offer_id=153&aff_id=35497)**.     
 
 然后选择任意国外的节点连接就行
 
