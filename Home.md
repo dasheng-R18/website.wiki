@@ -6,7 +6,7 @@
 ## 关于如何打开网页
 
 一般需要个 **爬tiz的工具例如 [Nord](http://get.affiliatescn.net/aff_c?offer_id=153&aff_id=35497)**.     
-
+或者更稳定点的 [Astrill](https://www.astrill.com/a/mqg5et3143i2)  （需要先fan出来才能用）<br/>
 然后选择任意国外的节点连接就行
 
 ![](https://res.cloudinary.com/drvlvxidz/image/upload/v1579217410/tt-Github/VPN/015_qfmmhc.jpg)
